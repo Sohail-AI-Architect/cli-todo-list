@@ -1,20 +1,40 @@
 {
-  "name": "ss-cli-todo-list",
+  "name": "cli-todo-list",
   "version": "1.0.0",
-  "description": "Command line todo list manager.",
-  "main": "main.js",
+  "description": "A clean, interactive command-line todo manager built with Node.js, TypeScript, and Inquirer.",
   "type": "module",
-  "bin": "main.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+  "main": "dist/main.js",
+  "bin": {
+    "cli-todo-list": "dist/main.js"
   },
-  "keywords": [],
-  "author": "Syeda Shanzay",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "start": "node dist/main.js",
+    "test": "npm run build && node --test dist/todoStore.test.js"
+  },
+  "keywords": [
+    "cli",
+    "todo",
+    "todo-list",
+    "typescript",
+    "nodejs",
+    "inquirer"
+  ],
+  "author": "Sohail",
   "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "inquirer": "^9.3.7"
   },
   "devDependencies": {
-    "@types/inquirer": "^9.0.7"
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^22.10.1",
+    "typescript": "^5.7.2"
   }
 }
