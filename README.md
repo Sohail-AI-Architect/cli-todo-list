@@ -7,6 +7,12 @@
 
 A clean, interactive command-line todo manager built with Node.js, TypeScript, and Inquirer. It supports adding, viewing, updating, completing, and deleting todos with local JSON persistence.
 
+## What to try
+
+Add a sample task, mark it complete and inspect the list. The local test command checks behavior without an interactive terminal.
+
+[Inspect CI runs](https://github.com/Sohail-AI-Architect/cli-todo-list/actions)
+
 ## Features
 
 - Add todos with non-empty validation
